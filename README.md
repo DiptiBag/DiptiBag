@@ -110,7 +110,7 @@ I'm a **Full Stack Developer** based in Kolkata. I design and build reliable, re
       <a href="https://github.com/DiptiBag/AI-Based-CCTV-Video-Monitoring"><b>View repository →</b></a>
     </td>
     <td width="50%" valign="top">
-      <h3>🧠 <a href="https://github.com/DiptiBag/InterviewEdge-AI-Complete">InterviewEdge AI</a></h3>
+      <h3>🧠 <a href="https://github.com/DiptiBag/InterviewEdge_AI_Complete">InterviewEdge AI</a></h3>
       <p>AI-powered interview preparation platform that helps candidates practise and improve.</p>
       <ul>
         <li>AI mock interviews</li>
@@ -127,7 +127,33 @@ I'm a **Full Stack Developer** based in Kolkata. I design and build reliable, re
       <img src="https://img.shields.io/badge/Bootstrap-7952B3?style=flat-square&logo=bootstrap&logoColor=white" />
       <img src="https://img.shields.io/badge/OpenAI%20API-412991?style=flat-square&logo=openai&logoColor=white" />
       <br/><br/>
-      <a href="https://github.com/DiptiBag/InterviewEdge-AI-Complete"><b>View repository →</b></a>
+      <a href="https://github.com/DiptiBag/InterviewEdge_AI_Complete"><b>View repository →</b></a>
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" valign="top">
+      <h3>🎓 <a href="https://github.com/DiptiBag/Student-Attendence-System">Student Attendance System</a></h3>
+      <p>Student management application for maintaining student records and tracking attendance.</p>
+      <ul>
+        <li>Student record management</li>
+        <li>Attendance tracking</li>
+        <li>Simple, easy-to-use interface</li>
+      </ul>
+      <!-- Add your tech badges here, e.g. PHP / Laravel / MySQL / Bootstrap -->
+      <br/>
+      <a href="https://github.com/DiptiBag/Student-Attendence-System"><b>View repository →</b></a>
+    </td>
+    <td width="50%" valign="top">
+      <h3>🍳 <a href="https://github.com/DiptiBag/Recipe_Finder">Recipe Radar</a></h3>
+      <p>Recipe discovery application to search and explore recipes quickly.</p>
+      <ul>
+        <li>Search and browse recipes</li>
+        <li>Clean, responsive interface</li>
+        <li>Quick access to recipe details</li>
+      </ul>
+      <!-- Add your tech badges here, e.g. HTML / CSS / JavaScript -->
+      <br/>
+      <a href="https://github.com/DiptiBag/Recipe_Finder"><b>View repository →</b></a>
     </td>
   </tr>
   <tr>
@@ -164,10 +190,6 @@ I'm a **Full Stack Developer** based in Kolkata. I design and build reliable, re
     </td>
   </tr>
 </table>
-
-<p align="center">
-  More: <a href="https://github.com/DiptiBag/Recipe_Finder">Recipe Finder</a> &nbsp;·&nbsp; <a href="https://github.com/DiptiBag/Recipe_Radar">Recipe Radar</a> &nbsp;·&nbsp; <a href="https://github.com/DiptiBag?tab=repositories"><b>All repositories →</b></a>
-</p>
 
 ---
 
