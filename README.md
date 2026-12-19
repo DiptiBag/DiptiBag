@@ -1,30 +1,47 @@
-<!-- HEADER -->
+<!-- ============================== HEADER ============================== -->
 <p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=6,11,20&height=220&section=header&text=Dipti%20Bag&fontSize=64&fontColor=ffffff&animation=fadeIn&fontAlignY=36&desc=Full%20Stack%20Developer%20%7C%20Building%20Modern%20Web%20Applications&descAlignY=58&descSize=20" width="100%" />
+  <img src="https://capsule-render.vercel.app/api?type=venom&color=gradient&customColorList=6,11,20&height=260&section=header&text=Dipti%20Bag&fontSize=70&fontColor=ffffff&animation=fadeIn&fontAlignY=42&desc=Full%20Stack%20Developer%20%C2%B7%20FastAPI%20%C2%B7%20React%20%C2%B7%20AI%20%26%20Computer%20Vision&descAlignY=64&descSize=18" width="100%" alt="Dipti Bag" />
 </p>
 
 <p align="center">
-  <a href="https://github.com/DiptiBag"><img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&pause=1200&color=A78BFA&center=true&vCenter=true&width=720&lines=Turning+ideas+into+responsive+web+applications;Building+scalable+APIs+and+clean+user+interfaces;Exploring+AI+%26+Computer+Vision+in+real+projects;Open+to+Full+Stack+%2F+Software+Developer+roles" alt="Typing SVG" /></a>
+  <a href="https://github.com/DiptiBag">
+    <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=21&pause=1400&color=A78BFA&center=true&vCenter=true&width=760&height=40&lines=Turning+ideas+into+scalable+web+applications;Designing+clean+APIs+and+polished+interfaces;Bringing+AI+%26+Computer+Vision+into+real+products;Open+to+Full+Stack+%2F+Software+Developer+roles" alt="Typing animation" />
+  </a>
 </p>
 
 <p align="center">
-  <a href="https://linkedin.com/in/diptibag/"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" /></a>
-  <a href="mailto:diptibag10102003@gmail.com"><img src="https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white" /></a>
-  <img src="https://img.shields.io/badge/Kolkata%2C%20India-2d333b?style=for-the-badge&logo=googlemaps&logoColor=white" />
-  <img src="https://img.shields.io/badge/Open%20to%20Work-2ea44f?style=for-the-badge" />
+  <a href="https://linkedin.com/in/diptibag/"><img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
+  <a href="mailto:diptibag10102003@gmail.com"><img src="https://img.shields.io/badge/Email-Get%20in%20Touch-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" /></a>
+  <img src="https://img.shields.io/badge/Kolkata%2C%20India-1f2937?style=for-the-badge&logo=googlemaps&logoColor=white" alt="Location" />
+  <img src="https://img.shields.io/badge/Open%20to%20Work-22c55e?style=for-the-badge" alt="Open to work" />
+</p>
+
+<p align="center">
+  <img src="https://komarev.com/ghpvc/?username=DiptiBag&label=Profile%20Views&color=7c3aed&style=flat-square" alt="Profile views" />
 </p>
 
 ---
 
-## 👩‍💻 About Me
+## 👋 About Me
 
-I'm a **Full Stack Developer** from Kolkata who enjoys turning ideas into clean, responsive and reliable web applications.
+I'm a **Full Stack Developer** based in Kolkata. I design and build reliable, responsive web applications, from the database and API layer to the interface people actually use. I enjoy working on products where **AI meets real-world problems**, such as video analytics and interview preparation.
 
-- 🔧 I build REST APIs, CRUD systems, dashboards and polished user interfaces
-- 🤖 I like integrating AI into real products, from AI-based video monitoring to AI interview platforms
-- 🎓 B.Tech in Electronics & Communication Engineering (2025)
-- 🌱 Always learning and improving my code quality
-- 📫 Open to Full Stack / Software Developer opportunities
+<table>
+  <tr>
+    <td width="33%" valign="top" align="center">
+      <h3>⚙️ Backend</h3>
+      REST APIs, authentication, CRUD systems and relational database design
+    </td>
+    <td width="33%" valign="top" align="center">
+      <h3>🎨 Frontend</h3>
+      Responsive, component-driven interfaces with React and modern CSS
+    </td>
+    <td width="33%" valign="top" align="center">
+      <h3>🤖 AI Integration</h3>
+      Computer vision with YOLO &amp; OpenCV, and LLM features via the OpenAI API
+    </td>
+  </tr>
+</table>
 
 ---
 
@@ -32,46 +49,41 @@ I'm a **Full Stack Developer** from Kolkata who enjoys turning ideas into clean,
 
 <table>
   <tr>
+    <td width="150"><b>Languages</b></td>
+    <td>
+      <img src="https://skillicons.dev/icons?i=py,js,php,c,cpp&theme=dark" alt="Languages" />
+    </td>
+  </tr>
+  <tr>
     <td><b>Frontend</b></td>
     <td>
-      <img src="https://img.shields.io/badge/React-61DAFB?style=for-the-badge&logo=react&logoColor=black" />
-      <img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black" />
-      <img src="https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white" />
-      <img src="https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white" />
-      <img src="https://img.shields.io/badge/Bootstrap-7952B3?style=for-the-badge&logo=bootstrap&logoColor=white" />
+      <img src="https://skillicons.dev/icons?i=react,html,css,bootstrap&theme=dark" alt="Frontend" />
     </td>
   </tr>
   <tr>
     <td><b>Backend</b></td>
     <td>
-      <img src="https://img.shields.io/badge/FastAPI-009688?style=for-the-badge&logo=fastapi&logoColor=white" />
-      <img src="https://img.shields.io/badge/Laravel-FF2D20?style=for-the-badge&logo=laravel&logoColor=white" />
-      <img src="https://img.shields.io/badge/PHP-777BB4?style=for-the-badge&logo=php&logoColor=white" />
-      <img src="https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white" />
+      <img src="https://skillicons.dev/icons?i=fastapi,laravel,php&theme=dark" alt="Backend" />
     </td>
   </tr>
   <tr>
-    <td><b>Database</b></td>
+    <td><b>Databases</b></td>
     <td>
-      <img src="https://img.shields.io/badge/PostgreSQL-4169E1?style=for-the-badge&logo=postgresql&logoColor=white" />
-      <img src="https://img.shields.io/badge/MySQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white" />
+      <img src="https://skillicons.dev/icons?i=postgres,mysql&theme=dark" alt="Databases" />
     </td>
   </tr>
   <tr>
-    <td><b>AI & Vision</b></td>
+    <td><b>AI &amp; Vision</b></td>
     <td>
-      <img src="https://img.shields.io/badge/YOLOv11-111F68?style=for-the-badge" />
-      <img src="https://img.shields.io/badge/OpenCV-5C3EE8?style=for-the-badge&logo=opencv&logoColor=white" />
-      <img src="https://img.shields.io/badge/OpenAI%20API-412991?style=for-the-badge&logo=openai&logoColor=white" />
+      <img src="https://skillicons.dev/icons?i=opencv&theme=dark" alt="OpenCV" />
+      <img src="https://img.shields.io/badge/YOLOv11-111F68?style=for-the-badge" alt="YOLOv11" />
+      <img src="https://img.shields.io/badge/OpenAI%20API-412991?style=for-the-badge&logo=openai&logoColor=white" alt="OpenAI API" />
     </td>
   </tr>
   <tr>
     <td><b>Tools</b></td>
     <td>
-      <img src="https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white" />
-      <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" />
-      <img src="https://img.shields.io/badge/Postman-FF6C37?style=for-the-badge&logo=postman&logoColor=white" />
-      <img src="https://img.shields.io/badge/VS%20Code-007ACC?style=for-the-badge&logo=visualstudiocode&logoColor=white" />
+      <img src="https://skillicons.dev/icons?i=git,github,vscode,postman&theme=dark" alt="Tools" />
     </td>
   </tr>
 </table>
@@ -80,85 +92,123 @@ I'm a **Full Stack Developer** from Kolkata who enjoys turning ideas into clean,
 
 ## 🚀 Featured Projects
 
-### 🎥 [AI-Based CCTV Video Monitoring](https://github.com/DiptiBag/AI-Based-CCTV-Video-Monitoring)
-> An AI-powered monitoring system that analyzes CCTV footage to understand employee activities and interactions using computer vision and deep learning.
-
-- 👤 Detects employee presence and workplace interactions using **YOLOv11 detection and pose estimation**
-- 📸 Captures visual evidence automatically
-- 📊 Generates productivity reports through an automated pipeline
-- 🖥️ Includes a web dashboard to review results
-
-![FastAPI](https://img.shields.io/badge/FastAPI-009688?style=flat-square&logo=fastapi&logoColor=white)
-![YOLOv11](https://img.shields.io/badge/YOLOv11-111F68?style=flat-square)
-![OpenCV](https://img.shields.io/badge/OpenCV-5C3EE8?style=flat-square&logo=opencv&logoColor=white)
-![PostgreSQL](https://img.shields.io/badge/PostgreSQL-4169E1?style=flat-square&logo=postgresql&logoColor=white)
-
-<br>
-
-### 🧠 [InterviewEdge AI](https://github.com/DiptiBag/InterviewEdge-AI-Complete)
-> An AI-based interview preparation platform for candidates.
-
-- 🎤 AI-powered mock interviews
-- 📄 Resume analysis with ATS scoring
-- 🛠️ Admin panel to manage the platform
-
-![React](https://img.shields.io/badge/React-61DAFB?style=flat-square&logo=react&logoColor=black)
-![FastAPI](https://img.shields.io/badge/FastAPI-009688?style=flat-square&logo=fastapi&logoColor=white)
-![MySQL](https://img.shields.io/badge/MySQL-4479A1?style=flat-square&logo=mysql&logoColor=white)
-![OpenAI](https://img.shields.io/badge/OpenAI%20API-412991?style=flat-square&logo=openai&logoColor=white)
-
-<br>
-
-### 📦 [Product Inventory System](https://github.com/DiptiBag/Product-Inventory-System)
-> A web application for managing products and stock.
-
-- ✅ Complete CRUD operations
-- 📈 Real-time stock tracking
-- 📱 Responsive dashboards
-
-![FastAPI](https://img.shields.io/badge/FastAPI-009688?style=flat-square&logo=fastapi&logoColor=white)
-![MySQL](https://img.shields.io/badge/MySQL-4479A1?style=flat-square&logo=mysql&logoColor=white)
-![Bootstrap](https://img.shields.io/badge/Bootstrap-7952B3?style=flat-square&logo=bootstrap&logoColor=white)
-![AJAX](https://img.shields.io/badge/AJAX-0A0A0A?style=flat-square)
-
-<br>
-
-### 🎬 [Movie React App](https://github.com/DiptiBag/Movie-React-App)
-> A responsive movie discovery application.
-
-- 🔍 Search, filter and sort movies
-- 🌙 Dark Mode support
-- 🔌 Live data from a REST API
-
-![React](https://img.shields.io/badge/React-61DAFB?style=flat-square&logo=react&logoColor=black)
-![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black)
-![REST API](https://img.shields.io/badge/REST%20API-0A0A0A?style=flat-square)
-
-<br>
-
-### 🍳 More Projects
-[Recipe Finder](https://github.com/DiptiBag/Recipe_Finder) • [Recipe Radar](https://github.com/DiptiBag/Recipe_Radar)
-
----
-
-## 📊 GitHub Stats
+<table>
+  <tr>
+    <td width="50%" valign="top">
+      <h3>🎥 <a href="https://github.com/DiptiBag/AI-Based-CCTV-Video-Monitoring">AI-Based CCTV Video Monitoring</a></h3>
+      <p>AI system that analyses CCTV footage to understand employee activity and interactions using computer vision.</p>
+      <ul>
+        <li>Detection and pose estimation with <b>YOLOv11</b></li>
+        <li>Automatic evidence capture with labelled frames</li>
+        <li>Admin dashboard with exportable PDF &amp; Excel reports</li>
+      </ul>
+      <img src="https://img.shields.io/badge/FastAPI-009688?style=flat-square&logo=fastapi&logoColor=white" />
+      <img src="https://img.shields.io/badge/YOLOv11-111F68?style=flat-square" />
+      <img src="https://img.shields.io/badge/OpenCV-5C3EE8?style=flat-square&logo=opencv&logoColor=white" />
+      <img src="https://img.shields.io/badge/PostgreSQL-4169E1?style=flat-square&logo=postgresql&logoColor=white" />
+    </td>
+    <td width="50%" valign="top">
+      <h3>🧠 <a href="https://github.com/DiptiBag/InterviewEdge-AI-Complete">InterviewEdge AI</a></h3>
+      <p>AI-powered interview preparation platform that helps candidates practise and improve.</p>
+      <ul>
+        <li>AI mock interviews</li>
+        <li>Resume analysis with ATS scoring</li>
+        <li>Admin panel for platform management</li>
+      </ul>
+      <img src="https://img.shields.io/badge/React-20232A?style=flat-square&logo=react&logoColor=61DAFB" />
+      <img src="https://img.shields.io/badge/FastAPI-009688?style=flat-square&logo=fastapi&logoColor=white" />
+      <img src="https://img.shields.io/badge/MySQL-4479A1?style=flat-square&logo=mysql&logoColor=white" />
+      <img src="https://img.shields.io/badge/OpenAI%20API-412991?style=flat-square&logo=openai&logoColor=white" />
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" valign="top">
+      <h3>📦 <a href="https://github.com/DiptiBag/Product-Inventory-System">Product Inventory System</a></h3>
+      <p>Web application for managing products and monitoring stock levels.</p>
+      <ul>
+        <li>Complete CRUD operations</li>
+        <li>Real-time stock tracking</li>
+        <li>Responsive dashboards</li>
+      </ul>
+      <img src="https://img.shields.io/badge/FastAPI-009688?style=flat-square&logo=fastapi&logoColor=white" />
+      <img src="https://img.shields.io/badge/MySQL-4479A1?style=flat-square&logo=mysql&logoColor=white" />
+      <img src="https://img.shields.io/badge/Bootstrap-7952B3?style=flat-square&logo=bootstrap&logoColor=white" />
+      <img src="https://img.shields.io/badge/AJAX-0A0A0A?style=flat-square" />
+    </td>
+    <td width="50%" valign="top">
+      <h3>🎬 <a href="https://github.com/DiptiBag/Movie-React-App">Movie React App</a></h3>
+      <p>Responsive movie discovery application powered by a live REST API.</p>
+      <ul>
+        <li>Search, filter and sort</li>
+        <li>Dark mode support</li>
+        <li>Clean, component-based UI</li>
+      </ul>
+      <img src="https://img.shields.io/badge/React-20232A?style=flat-square&logo=react&logoColor=61DAFB" />
+      <img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black" />
+      <img src="https://img.shields.io/badge/REST%20API-0A0A0A?style=flat-square" />
+    </td>
+  </tr>
+</table>
 
 <p align="center">
-  <img height="170" src="https://github-readme-stats.vercel.app/api?username=DiptiBag&show_icons=true&theme=tokyonight&hide_border=true&bg_color=0d1117" />
-  <img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=DiptiBag&layout=compact&theme=tokyonight&hide_border=true&bg_color=0d1117" />
+  More: <a href="https://github.com/DiptiBag/Recipe_Finder">Recipe Finder</a> &nbsp;·&nbsp; <a href="https://github.com/DiptiBag/Recipe_Radar">Recipe Radar</a> &nbsp;·&nbsp; <a href="https://github.com/DiptiBag?tab=repositories"><b>All repositories →</b></a>
 </p>
 
 ---
 
-## 📬 Let's Connect
+## 💼 Experience
+
+<table>
+  <tr>
+    <td width="170" valign="top"><b>Python Backend Developer Intern</b></td>
+    <td>
+      <b>EJOBINDIA</b><br/>
+      Hands-on backend development with Python, REST API design and relational databases.
+    </td>
+  </tr>
+</table>
+
+---
+
+## 🎓 Education &amp; Certifications
+
+**Education**
+
+- 🎓 **B.Tech**, Electronics &amp; Communication Engineering — Hooghly Engineering and Technology College (MAKAUT), 2025
+- 🎓 **Diploma**, Electronics &amp; Telecommunication Engineering — Women's Polytechnic Chandernagore, 2022
+
+**Certifications**
+
+- 🏅 Python Backend Developer Training — EJOBINDIA, Kolkata
+- 🏅 Statistics with Python — Coursera
+- 🏅 Introduction to the Internet of Things and Embedded Systems — Coursera
+
+---
+
+## 📊 GitHub Activity
 
 <p align="center">
-  <a href="https://linkedin.com/in/diptibag/"><img src="https://img.shields.io/badge/Connect%20on%20LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" /></a>
-  <a href="mailto:diptibag10102003@gmail.com"><img src="https://img.shields.io/badge/Send%20an%20Email-D14836?style=for-the-badge&logo=gmail&logoColor=white" /></a>
+  <img height="170" src="https://github-readme-stats.vercel.app/api?username=DiptiBag&show_icons=true&theme=tokyonight&hide_border=true&bg_color=0d1117&title_color=a78bfa&icon_color=a78bfa" alt="GitHub stats" />
+  <img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=DiptiBag&layout=compact&theme=tokyonight&hide_border=true&bg_color=0d1117&title_color=a78bfa" alt="Top languages" />
 </p>
 
-<p align="center">⭐ If you like my work, feel free to star my repositories!</p>
+<p align="center">
+  <img src="https://streak-stats.demolab.com?user=DiptiBag&theme=tokyonight&hide_border=true&background=0d1117&ring=a78bfa&fire=a78bfa&currStreakLabel=a78bfa" alt="Contribution streak" />
+</p>
+
+---
+
+## 🤝 Let's Work Together
+
+I'm open to **Full Stack / Software Developer** opportunities and happy to talk about interesting projects.
 
 <p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=6,11,20&height=120&section=footer" width="100%" />
+  <a href="https://linkedin.com/in/diptibag/"><img src="https://img.shields.io/badge/Connect%20on%20LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
+  <a href="mailto:diptibag10102003@gmail.com"><img src="https://img.shields.io/badge/Send%20an%20Email-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" /></a>
+</p>
+
+<p align="center"><i>Build. Learn. Improve. Repeat.</i></p>
+
+<p align="center">
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=6,11,20&height=120&section=footer" width="100%" alt="" />
 </p>
