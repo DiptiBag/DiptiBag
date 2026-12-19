@@ -1,6 +1,6 @@
 <!-- ============================== HEADER ============================== -->
 <p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=venom&color=gradient&customColorList=6,11,20&height=260&section=header&text=Dipti%20Bag&fontSize=70&fontColor=ffffff&animation=fadeIn&fontAlignY=42&desc=Full%20Stack%20Developer%20%C2%B7%20FastAPI%20%C2%B7%20React%20%C2%B7%20AI%20%26%20Computer%20Vision&descAlignY=64&descSize=18" width="100%" alt="Dipti Bag" />
+  <img src="https://capsule-render.vercel.app/api?type=venom&color=gradient&customColorList=6,11,20&height=260&section=header&text=Dipti%20Bag&fontSize=70&fontColor=ffffff&animation=fadeIn&fontAlignY=42&desc=Full%20Stack%20Developer%20%C2%B7%20Laravel%20%C2%B7%20React%20%C2%B7%20FastAPI%20%C2%B7%20AI%20%26%20Computer%20Vision&descAlignY=64&descSize=17" width="100%" alt="Dipti Bag" />
 </p>
 
 <p align="center">
@@ -63,13 +63,13 @@ I'm a **Full Stack Developer** based in Kolkata. I design and build reliable, re
   <tr>
     <td><b>Backend</b></td>
     <td>
-      <img src="https://skillicons.dev/icons?i=fastapi,laravel,php&theme=dark" alt="Backend" />
+      <img src="https://skillicons.dev/icons?i=laravel,php,fastapi&theme=dark" alt="Backend" />
     </td>
   </tr>
   <tr>
     <td><b>Databases</b></td>
     <td>
-      <img src="https://skillicons.dev/icons?i=postgres,mysql&theme=dark" alt="Databases" />
+      <img src="https://skillicons.dev/icons?i=mysql,postgres&theme=dark" alt="Databases" />
     </td>
   </tr>
   <tr>
@@ -106,6 +106,8 @@ I'm a **Full Stack Developer** based in Kolkata. I design and build reliable, re
       <img src="https://img.shields.io/badge/YOLOv11-111F68?style=flat-square" />
       <img src="https://img.shields.io/badge/OpenCV-5C3EE8?style=flat-square&logo=opencv&logoColor=white" />
       <img src="https://img.shields.io/badge/PostgreSQL-4169E1?style=flat-square&logo=postgresql&logoColor=white" />
+      <br/><br/>
+      <a href="https://github.com/DiptiBag/AI-Based-CCTV-Video-Monitoring"><b>View repository →</b></a>
     </td>
     <td width="50%" valign="top">
       <h3>🧠 <a href="https://github.com/DiptiBag/InterviewEdge-AI-Complete">InterviewEdge AI</a></h3>
@@ -124,6 +126,8 @@ I'm a **Full Stack Developer** based in Kolkata. I design and build reliable, re
       <img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black" />
       <img src="https://img.shields.io/badge/Bootstrap-7952B3?style=flat-square&logo=bootstrap&logoColor=white" />
       <img src="https://img.shields.io/badge/OpenAI%20API-412991?style=flat-square&logo=openai&logoColor=white" />
+      <br/><br/>
+      <a href="https://github.com/DiptiBag/InterviewEdge-AI-Complete"><b>View repository →</b></a>
     </td>
   </tr>
   <tr>
@@ -141,6 +145,8 @@ I'm a **Full Stack Developer** based in Kolkata. I design and build reliable, re
       <img src="https://img.shields.io/badge/CSS3-1572B6?style=flat-square&logo=css3&logoColor=white" />
       <img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black" />
       <img src="https://img.shields.io/badge/Bootstrap-7952B3?style=flat-square&logo=bootstrap&logoColor=white" />
+      <br/><br/>
+      <a href="https://github.com/DiptiBag/Product-Inventory-System"><b>View repository →</b></a>
     </td>
     <td width="50%" valign="top">
       <h3>🎬 <a href="https://github.com/DiptiBag/Movie-React-App">Movie React App</a></h3>
@@ -153,6 +159,8 @@ I'm a **Full Stack Developer** based in Kolkata. I design and build reliable, re
       <img src="https://img.shields.io/badge/React-20232A?style=flat-square&logo=react&logoColor=61DAFB" />
       <img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black" />
       <img src="https://img.shields.io/badge/REST%20API-0A0A0A?style=flat-square" />
+      <br/><br/>
+      <a href="https://github.com/DiptiBag/Movie-React-App"><b>View repository →</b></a>
     </td>
   </tr>
 </table>
@@ -167,7 +175,7 @@ I'm a **Full Stack Developer** based in Kolkata. I design and build reliable, re
 
 <table>
   <tr>
-    <td width="170" valign="top"><b>Python Backend Developer Intern</b></td>
+    <td width="200" valign="top"><b>Python Backend Developer Intern</b></td>
     <td>
       <b>EJOBINDIA</b><br/>
       Hands-on backend development with Python, REST API design and relational databases.
